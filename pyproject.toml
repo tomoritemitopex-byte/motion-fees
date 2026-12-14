@@ -1,0 +1,5 @@
+[project]
+name = "motion-fees"
+version = "0.1.0"
+description = "The fee market whose commodity is ion travel"
+requires-python = ">=3.10"
